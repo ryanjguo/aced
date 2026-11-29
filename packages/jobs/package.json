@@ -18,13 +18,13 @@
   },
   "dependencies": {
     "@aced/redis": "workspace:*",
-    "bullmq": "^6.7.8"
+    "bullmq": "^6.7.10"
   },
   "devDependencies": {
     "@aced/tsconfig": "workspace:*",
     "@types/node": "^22",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "typescript": "^5",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
