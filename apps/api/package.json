@@ -21,8 +21,8 @@
     "@fastify/cors": "^11.4.3",
     "@fastify/helmet": "^13.2.0",
     "@fastify/rate-limit": "^11.3.0",
-    "@sentry/node": "^11.16.0",
-    "better-auth": "^1.7.27",
+    "@sentry/node": "^11.19.0",
+    "better-auth": "^1.7.28",
     "fastify": "^5.12.8",
     "fastify-type-provider-zod": "^7.0.0",
     "zod": "^4.6.7"
@@ -30,9 +30,9 @@
   "devDependencies": {
     "@aced/tsconfig": "workspace:*",
     "@types/node": "^22",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "tsx": "^4.23.15",
     "typescript": "^5",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
