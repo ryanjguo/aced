@@ -19,15 +19,15 @@
     "@aced/ranking": "workspace:*",
     "@aced/redis": "workspace:*",
     "@aced/types": "workspace:*",
-    "@sentry/node": "^11.16.0",
-    "bullmq": "^6.7.8"
+    "@sentry/node": "^11.23.0",
+    "bullmq": "^6.7.12"
   },
   "devDependencies": {
     "@aced/tsconfig": "workspace:*",
     "@types/node": "^22",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "tsx": "^4.23.15",
     "typescript": "^5",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }

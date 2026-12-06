@@ -22,8 +22,8 @@
     "knip": "DATABASE_URL=${DATABASE_URL:-postgres://localhost/knip} knip"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "knip": "^6.47.0",
+    "@biomejs/biome": "^2.6.10",
+    "knip": "^6.50.0",
     "turbo": "^2.11.13"
   },
   "pnpm": {
