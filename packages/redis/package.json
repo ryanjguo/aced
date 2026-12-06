@@ -20,6 +20,6 @@
   "devDependencies": {
     "@aced/tsconfig": "workspace:*",
     "@types/node": "^22",
-    "typescript": "^5"
+    "typescript": "^7"
   }
 }
