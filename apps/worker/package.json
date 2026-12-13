@@ -19,8 +19,8 @@
     "@aced/ranking": "workspace:*",
     "@aced/redis": "workspace:*",
     "@aced/types": "workspace:*",
-    "@sentry/node": "^11.23.0",
-    "bullmq": "^6.7.12"
+    "@sentry/node": "^11.26.0",
+    "bullmq": "^6.7.13"
   },
   "devDependencies": {
     "@aced/tsconfig": "workspace:*",
