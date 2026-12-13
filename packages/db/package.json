@@ -27,7 +27,7 @@
   "devDependencies": {
     "@aced/ranking": "workspace:*",
     "@aced/tsconfig": "workspace:*",
-    "@types/node": "^22",
+    "@types/node": "^26",
     "@vitest/coverage-v8": "5.1.2",
     "drizzle-kit": "^0.31.11",
     "tsx": "^4.23.15",
